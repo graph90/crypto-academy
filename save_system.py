@@ -79,48 +79,4 @@ def autosave(player):
             json.dump(data,file,indent=4)
     except Exception:
         pass
-        
-if __name__ == "__main__":
-
-    print("=" * 45)
-    print("SAVE SYSTEM TEST")
-    print("=" * 45)
-
-
-
-    player = load()
-
-
-    player.gain_xp(
-        50
-    )
-
-    player.gain_coins(
-        25
-    )
-
-    player.correct_answer()
-
-
-    print(
-        "\nPlayer after rewards:\n"
-    )
-
-
-    player.display_stats()
-
-
-    save(
-        player
-    )
-
-
-    print(
-        "\nLoading save back...\n"
-    )
-
-
-    loaded = load()
-
-
-    loaded.display_stats()
+   
