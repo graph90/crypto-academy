@@ -39,6 +39,7 @@ Players start as a beginner cryptography agent and progress by completing missio
 Example progression:
 
 Level 1
+
 └── Caesar Cipher
 
 Level 3
