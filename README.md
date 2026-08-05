@@ -39,12 +39,16 @@ Players start as a beginner cryptography agent and progress by completing missio
 Example progression:
 Level 1
 └── Caesar Cipher
+
 Level 3
 └── Atbash Cipher
+
 Level 5
 └── Vigenère Cipher
+
 Level 7
 └── XOR Encryption
+
 Level 10
 └── SHA-256 Hashing
 
