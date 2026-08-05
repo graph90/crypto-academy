@@ -37,6 +37,7 @@ More cryptography challenges will be added over time.
 Players start as a beginner cryptography agent and progress by completing missions.
 
 Example progression:
+
 Level 1
 └── Caesar Cipher
 
