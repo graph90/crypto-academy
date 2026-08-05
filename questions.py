@@ -90,7 +90,7 @@ def explanation(question):
 
 if __name__ == "__main__":
     from player import Player
-    player = Player("Nathan")
+    player = Player("user")
     player.ciphers_unlocked = [
         "Caesar",
         "Atbash",
