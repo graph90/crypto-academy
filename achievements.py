@@ -84,11 +84,3 @@ def show_unlocks(new_unlocks):
 
         print(achievement["name"])
         print(achievement["description"])
-
-if __name__ == "__main__":
-    from player import Player
-    player = Player("Agent")
-    player.total_correct = 1
-    unlocks = check_achievements(player)
-    show_unlocks(unlocks)
-    display_achievements(player)
