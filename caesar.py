@@ -77,25 +77,3 @@ def generate_question():
         "choices": choices,
         "answer": answer
     }
-
-if __name__ == "__main__":
-    print("=" * 50)
-    print("CAESAR CIPHER TEST")
-    print("=" * 50)
-    question = generate_question()
-    print(f"\nShift: {question['shift']}")
-    print(f"Ciphertext: {question['ciphertext']}")
-    print("\nChoices:\n")
-    letters = ["A", "B", "C", "D"]
-    for i, choice in enumerate(question["choices"]):
-        print(f"{letters[i]}) {choice}")
-    print(f"\nCorrect Answer: {letters[question['answer']]}")
-    print(f"Plaintext: {question['plaintext']}")
-    print("\nEncryption Test")
-    print("-" * 50)
-    sample = "HELLO WORLD"
-    encrypted = encrypt(sample, 3)
-    decrypted = decrypt(encrypted, 3)
-    print("Original :", sample)
-    print("Encrypted:", encrypted)
-    print("Decrypted:", decrypted)
