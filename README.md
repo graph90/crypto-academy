@@ -48,25 +48,9 @@ Level 7
 Level 10
 └── SHA-256 Hashing
 
-## 🚀 Installation
-
 Clone the repository:
 
 ```bash
 git clone https://github.com/graph90/crypto-academy.git
 cd crypto-academy
 python3 crypto_game.py
-crypto-academy/
-│
-├── crypto_game.py      # Main game engine
-├── player.py           # Player progression system
-├── questions.py        # Mission generator
-├── achievements.py     # Achievement system
-├── save_system.py      # Save/load handling
-├── ui.py               # Terminal interface
-│
-├── caesar.py            # Caesar cipher
-├── atbash.py            # Atbash cipher
-├── vigenere.py          # Vigenère cipher
-├── xor.py               # XOR encryption
-├── hashes.py            # Hashing concepts
