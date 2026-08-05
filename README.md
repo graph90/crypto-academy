@@ -40,19 +40,19 @@ Example progression:
 
 Level 1
 
-└── Caesar Cipher
+── Caesar Cipher
 
 Level 3
-└── Atbash Cipher
+── Atbash Cipher
 
 Level 5
-└── Vigenère Cipher
+── Vigenère Cipher
 
 Level 7
-└── XOR Encryption
+── XOR Encryption
 
 Level 10
-└── SHA-256 Hashing
+── SHA-256 Hashing
 
 Clone the repository:
 
